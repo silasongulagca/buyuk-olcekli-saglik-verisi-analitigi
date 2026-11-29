@@ -1,7 +1,7 @@
 # Proje 10: Büyük Ölçekli Sağlık Verisi Analitiği — Veri Sözlüğü (Data Dictionary)
 
 **Kaynak Veri Seti:** CDC Behavioral Risk Factor Surveillance System (BRFSS 2015) — Diabetes Health Indicators  
-**Ölçeklendirilen Boyutlar:** 100.000 | 1.000.000 | 5.000.000 kayıt (+%1 mükerrer kayıt ile 5.050.000 satır)  
+**Ölçeklendirilen Boyutlar:** 253.680 | 1.000.000 | 5.000.000 kayıt (+%1 mükerrer kayıt ile 5.050.000 satır)  
 **Depolama Formatları:** CSV vs. Apache Parquet (Snappy sıkıştırma)
 
 | Sütun Adı | Veri Tipi | Açıklama | Geçerli Değer Aralığı / Kodlama | Veri Kalitesi & Gizlilik Notu (Veracity / PII) |
